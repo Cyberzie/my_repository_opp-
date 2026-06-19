@@ -16,14 +16,10 @@ class Car:
         print(f"Year: {self.year}")
 
     def get_color(self):
-        print(f"color: {self.color}")
-
+        print(f"Color: {self.color}")
 
 my_car1 = Car(color = "Blue", brand = "Toyota", max_speed = "1800km/hr", year = "2027")
 my_car2 = Car(color = "Red", brand = "Korope", max_speed = "120km/hr", year = "1997")
-
-my_car1 = Car(color = "Blue", brand = "Toyota", max_speed = "1800km/hr", year = "2027")
-
     
 my_car1.print_properties()
 my_car2.print_properties()
