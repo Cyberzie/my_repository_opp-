@@ -7,11 +7,12 @@ class Rectangle:
         
 
 obj1 = Rectangle(length = 30, breadth= 60)
+obj2 = Rectangle(length = 50, breadth= 20)
 
 print(obj1.length)
 print(obj1.colour)
-
-
+print(obj2.length)
+print(obj2.colour)
 
 class Vehicle:
     running = False 
@@ -24,7 +25,7 @@ class Vehicle:
         else:
             print(f"It is not running")
 
-v1 = Vehicle(owner = "Adeiza Sumaila")
+v1 = Vehicle("Adeiza Sumaila")
 print(v1.owner)
 
 
